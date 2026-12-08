@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="Dragon Coin — a community-focused digital project concept on Solana.">
+  <title>DRAGON COIN | $DRGN</title>
+  <style>
+    :root{--bg:#090711;--panel:#151022;--panel2:#1d1530;--purple:#a875ff;--purple2:#713be6;--text:#f7f2ff;--muted:#b9adc9;--line:rgba(190,145,255,.2)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -15%,#32145b 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:900;letter-spacing:.12em}.brand span{color:var(--purple)}
+    nav{display:flex;gap:28px;color:var(--muted);font-size:.92rem}nav a:hover{color:var(--text)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px;padding:70px 0}
+    .eyebrow{color:#c59aff;text-transform:uppercase;letter-spacing:.22em;font-size:.76rem;font-weight:800}
+    h1{font-size:clamp(3.2rem,8vw,6.6rem);line-height:.94;letter-spacing:-.065em;margin:18px 0}
+    h1 span{display:block;color:var(--purple)}
+    .lead{max-width:560px;color:var(--muted);font-size:1.12rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:13px 20px;border-radius:12px;font-weight:800;border:1px solid var(--line);display:inline-block}
+    .btn.primary{background:linear-gradient(110deg,#8f4cff,#5726b7);border:0;box-shadow:0 10px 35px #6b32c544}
+    .btn.secondary{background:#ffffff08}
+    .coin-stage{min-height:390px;display:grid;place-items:center;position:relative}
+    .orb{width:min(340px,78vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,#382052,#120d1e 62%,#08060d);border:1px solid #c49aff66;box-shadow:0 0 70px #8b45ff33,inset 0 0 45px #a36aff22;position:relative}
+    .orb:before{content:"";position:absolute;inset:15px;border:1px solid #b98aff66;border-radius:50%}
+    .dragon{font-size:clamp(7rem,19vw,12rem);filter:drop-shadow(0 0 24px #a66aff);transform:rotate(-12deg)}
+    .coin-label{position:absolute;bottom:35px;text-align:center;letter-spacing:.25em;font-size:.8rem;font-weight:900;color:#d7c2ff}
+    section{padding:78px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:650px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,5vw,3.3rem);line-height:1.05;margin:10px 0}
+    .section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#1b1428,#100d19);border:1px solid var(--line);border-radius:18px;padding:24px}
+    .card .icon{font-size:1.5rem}.card h3{margin:12px 0 5px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .tokenomics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .metric{padding:25px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+    .metric strong{display:block;font-size:1.8rem;color:#d6baff}.metric small{color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
+    .notice{border:1px solid #a875ff55;background:#a875ff0d;border-radius:16px;padding:22px;color:#d9cdea}
+    footer{padding:35px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:760px){nav{gap:14px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:58px 0 35px;min-height:auto}.coin-stage{min-height:320px}.grid,.tokenomics{grid-template-columns:1fr}.wrap{width:min(100% - 30px,600px)}header{height:68px}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home">DRAGON<span>COIN</span></a>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#vision">Vision</a><a href="#token">Token</a></nav>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">A community-first concept</div>
+        <h1>THE POWER<br>OF THE <span>DRAGON.</span></h1>
+        <p class="lead">Meet Dragon Coin — a digital community project concept inspired by the strength, focus and imagination of the dragon.</p>
+        <div class="actions"><a class="btn primary" href="#about">Discover the project</a><a class="btn secondary" href="#token">Token details</a></div>
+      </div>
+      <div class="coin-stage" aria-label="Purple and black Dragon Coin emblem">
+        <div class="orb"><div class="dragon" aria-hidden="true">🐉</div><div class="coin-label">DRAGON · $DRGN</div></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">01 / About</div><h2>More than a name.<br>A community idea.</h2><p>Dragon Coin is at the concept stage. The goal is to shape a transparent, welcoming digital community and explore blockchain technology responsibly.</p></div>
+        <div class="grid">
+          <article class="card"><div class="icon">🐉</div><h3>Strong identity</h3><p>A bold black-and-purple visual identity built around the dragon symbol.</p></article>
+          <article class="card"><div class="icon">🌐</div><h3>Community first</h3><p>A project concept focused on learning, creativity and community participation.</p></article>
+          <article class="card"><div class="icon">🔎</div><h3>Transparency</h3><p>Clear information and responsible communication come before any launch decision.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="vision">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">02 / Vision</div><h2>Build with purpose.</h2><p>Our starting principles are simple: learn first, communicate clearly and put community safety ahead of hype.</p></div>
+        <div class="grid">
+          <article class="card"><h3>Learn</h3><p>Understand blockchain basics and the responsibilities involved in digital assets.</p></article>
+          <article class="card"><h3>Be clear</h3><p>Publish accurate project information and clearly label plans that are still proposals.</p></article>
+          <article class="card"><h3>Stay responsible</h3><p>No promises of returns, guaranteed value or risk-free participation.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="token">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">03 / Token concept</div><h2>Meet $DRGN.</h2><p>The following details are proposed project settings only. No token launch or public sale is being announced.</p></div>
+        <div class="tokenomics">
+          <div class="metric"><small>Proposed name</small><strong>Dragon Coin</strong></div>
+          <div class="metric"><small>Proposed symbol</small><strong>$DRGN</strong></div>
+          <div class="metric"><small>Proposed network</small><strong>Solana</strong></div>
+          <div class="metric"><small>Proposed supply</small><strong>10,000,000</strong></div>
+          <div class="metric"><small>Decimals</small><strong>9</strong></div>
+          <div class="metric"><small>Status</small><strong>Concept</strong></div>
+        </div>
+        <div class="notice" style="margin-top:20px"><strong>Important notice</strong><br>Dragon Coin is an early-stage concept, not an offer to sell or a recommendation to buy any digital asset. The proposed token details may change. Cryptoassets can be highly volatile and may result in a total loss. No price, profit or future value is promised. Any future issuance or public offering would require appropriate adult oversight and legal and regulatory review.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><span>© 2026 Dragon Coin — Concept project</span><span>Built for the Dragon Community.</span></div></footer>
+</body>
+</html>
